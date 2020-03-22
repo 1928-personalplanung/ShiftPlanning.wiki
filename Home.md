@@ -6,4 +6,5 @@ Ein Projekt für die Personalplanung von Krankenhäuser, um Kontaktketten zu ide
 
 ## Dokumentation
 [Eingesetzte Technologien](https://github.com/1928-personalplanung/ShiftPlanning/wiki/Eingesetzte-Technologien)
+
 [Ablauf & Datenstrukturen](https://github.com/1928-personalplanung/ShiftPlanning/wiki/Ablauf-&-Datenstrukturen)
